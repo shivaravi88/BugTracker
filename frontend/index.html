@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bug Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🐞 Bug Tracker</h1>
+
+    <form id="bugForm">
+      <input type="text" id="title" placeholder="Bug Title" required />
+      <input type="text" id="project" placeholder="Project Name" required />
+      <input type="text" id="reporter" placeholder="Reporter Name" required />
+      <select id="status">
+        <option value="open">Open</option>
+        <option value="in progress">In Progress</option>
+        <option value="closed">Closed</option>
+      </select>
+      <button type="submit">Add Bug</button>
+    </form>
+
+    <h2>All Issues</h2>
+    <!-- keep only this -->
+    <div id="issues-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

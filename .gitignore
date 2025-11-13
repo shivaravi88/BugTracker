@@ -1,0 +1,7 @@
+# Ignore node dependencies
+node_modules/
+.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db

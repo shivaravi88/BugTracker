@@ -1,0 +1,125 @@
+/* ===== Global Styles ===== */
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== Container ===== */
+.container {
+  width: 90%;
+  max-width: 700px;
+  background: #fff;
+  margin-top: 50px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #2f3640;
+  margin-bottom: 20px;
+}
+
+/* ===== Form Styles ===== */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form input,
+form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.4);
+}
+
+form button {
+  grid-column: span 2;
+  padding: 12px;
+  background: #007bff;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+form button:hover {
+  background: #0056b3;
+}
+
+/* ===== Bug Card ===== */
+.bug {
+  background: #f1f2f6;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  transition: 0.2s;
+}
+
+.bug:hover {
+  transform: scale(1.01);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bug h3 {
+  margin: 0 0 6px 0;
+  color: #2f3640;
+}
+
+.bug p {
+  margin: 4px 0;
+  color: #353b48;
+}
+
+/* ===== Status Badge ===== */
+.status {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.status.open { background: #e84118; }       /* Red */
+.status.inprogress { background: #fbc531; } /* Yellow */
+.status.closed { background: #44bd32; }     /* Green */
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  form button {
+    grid-column: 1;
+  }
+
+  .container {
+    padding: 20px;
+  }
+}
+
